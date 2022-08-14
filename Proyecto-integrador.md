@@ -1,1 +1,2 @@
+# Retrospectiva:
 Lamentablemente, realice el trabajo individualmente, por lo cual no se pudo aplicar la mayoria de los conceptos. Si pude cargar un nuevo proyecto, crear los distintos **SPRINT **determinar cada una de sus **ISSUES**, crear el **MILESTONE **correspondiente. 
